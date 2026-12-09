@@ -1,23 +1,28 @@
-use eco_gaming_audit_registry::{Item, select};
+use eco_gaming_audit_registry::{AuditEvent, AuditRegistry, ModerationDecision, SessionChange};
 
-fn main() {
-    let items = [
-        Item {
-            id: "primary".into(),
-            priority: 5,
-            active: true,
+fn main() -> Result<(), Box<dyn std::error::Error>> {
+    let mut registry = AuditRegistry::new();
+    registry.append(
+        1_735_689_600_000,
+        "moderator-7",
+        "player-42",
+        AuditEvent::Moderation {
+            target_id: "player-42".into(),
+            decision: ModerationDecision::Warned,
+            reason: "Demonstration audit entry".into(),
         },
-        Item {
-            id: "secondary".into(),
-            priority: 2,
-            active: true,
+    )?;
+    registry.append(
+        1_735_689_601_000,
+        "host-2",
+        "session-19",
+        AuditEvent::SessionChange {
+            session_id: "session-19".into(),
+            change: SessionChange::Created,
+            details: None,
         },
-    ];
-    match select(&items, 1) {
-        Ok(selection) => println!("Game operations: {:?}", selection.selected),
-        Err(error) => {
-            eprintln!("selection failed: {error:?}");
-            std::process::exit(1);
-        }
-    }
+    )?;
+    registry.verify()?;
+    println!("{}", registry.export_json()?);
+    Ok(())
 }
