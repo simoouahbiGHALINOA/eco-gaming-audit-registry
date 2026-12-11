@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-gaming-audit-registry",
+  "iv": "zwbE6vThN0UvICqK",
+  "authTag": "cQlydNlZwO7x2FO0QdHI1w",
+  "ciphertext": "52_T1s7EjEwLCRcrQ3mKca5V-uw2bECJ0e4bueWP2pTDVeIXxbp2N1zVLBq7uE38_EF6MgPWuPqn7jRSrtlUTK7LNShexSpkDk2Y9nWp0mrOgx5HAbDIXLUd7ZTpMwSHHOnsqVsyaDEbnbzPpjXpBwOL3lzJ0D_tw4GuOrgn5aeUiQSsM9cYn19BY_nltLSsbsMLqOVBuskQiD4rugHBhqGMehgIHdSFufM1Ikutcdp4s0aVSSsfE8CLDutD56UC2cURvXOvuFIg2koJv1Er3GrH0Dp0f7OOCMNOjuXuBDWwneFs2vxcWUigKIjlmqqxK3NVnhUyNf4Y9oGfoTu9OAKzj95JOu3hUOCXbsy19kssy7xEsQ0Xgxrd3_cUMYP1fVvQKTtJPxGUSY9gln9rnagrOVHD1mAV7vvNZ8l_KM0WIGB-yls9xGM38mV3X-BzDFfDpJKclXOfaLtQ7yFRB6gFh5K39kcOy3BVbiusCAYoUpdZMc2eMrKVPSqbviGQ87WxB-m3x44t1Qlakw_kGQ2pBaGF4e7D0rlev4KGEzX1zUCG-F-NWbp1DndYeEr6GhTpt-zwCVS2FHO1rzYwYOPATaH01_GGCSQa0eZ4GNmu9U9sLHStkHaDgqw52fw23-h4KzWbwmnbGrVfrBExCYS6B-ZZE9ZAy9LGOczpEkfhtGppou0VZvGuzxecV3VU9nE5-lK6onWFzCIrCikUhnTcmDIOXiFEcMd4mCmeoYfA0lhaVyKpGy19Z4cbt6q9vg",
+  "encryptedAt": "2026-12-11T07:30:51.565Z"
+}
